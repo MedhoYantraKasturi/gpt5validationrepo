@@ -6,7 +6,7 @@ import dotenv
 dotenv.load_dotenv()
 
 logging.basicConfig(
-    filename="gpt5-verbosity-test.log",
+    filename="test5-gpt5-verbosity-test.log",
     encoding='utf-8',
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s",
